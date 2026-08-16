@@ -138,8 +138,8 @@ A collaborative platform combining real-time chat, a shared whiteboard, and an A
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=ayishanu17-crypto&show_icons=true&theme=default&hide_title=true" width="48%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayishanu17-crypto&layout=compact&theme=default&hide_title=true" width="35%" />
+<img src="https://github-stats-extended.vercel.app/api?username=ayishanu17-crypto&show_icons=true&theme=default&hide_title=true" width="48%" />
+<img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ayishanu17-crypto&layout=compact&theme=default&hide_title=true" width="35%" />
 
 </div>
 
