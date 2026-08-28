@@ -130,7 +130,7 @@ A collaborative platform combining real-time chat, a shared whiteboard, and an A
 ## 🏆 Achievements
 
 - 🏆 **Top 50 of 130+ teams** — Gitanjali College 48-Hour Hackathon
-- ☁️ **Cloud Junction Ambassador** — promoting technical programs and engaging students around cloud initiatives *(July 2026 – Present)*
+- ☁️ **Cloud Junction Ambassador** — promoting technical programs and engaging students around cloud initiatives *(July 2026)*
 
 <br>
 
