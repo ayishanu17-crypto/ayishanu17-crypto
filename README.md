@@ -70,7 +70,7 @@ A collaborative platform combining real-time chat, a shared whiteboard, and an A
 - Multiple collaborative tools unified into a single responsive interface
 - AI-powered doubt-solving feature integrated into the platform
 
-🔗 Repository *(link to be added)*
+🔗 [Repository](https://github.com/ayishanu17-crypto/study-room)
 
 <br>
 
