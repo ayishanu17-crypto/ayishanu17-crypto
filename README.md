@@ -7,7 +7,8 @@
 
 B.Tech Computer Science and Engineering student passionate about building intelligent applications, exploring data-driven solutions, and applying AI/ML to real-world problems.
 
-[GitHub](https://github.com/ayishanu17-crypto) • [LinkedIn](https://www.linkedin.com/in/ayisha-shaik-60018a354/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ayishanu17-crypto)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayisha-shaik-60018a354/)
 
 </div>
 
@@ -39,7 +40,7 @@ const ayisha = {
   ],
   experience: [
     "Cloud Junction Ambassador",
-    "Software & Web Development Projects"
+    "Software Development Projects"
   ],
   openTo: [
     "Internships",
@@ -50,20 +51,22 @@ const ayisha = {
 };
 ```
 
+---
+
 ## 🧠 About Me
 
 - 🎓 5th-semester B.Tech CSE student developing expertise in Python, Data Science and AI/ML.
 - 📊 Exploring data analysis, statistical concepts, NumPy, Pandas and SQL.
 - 🤖 Interested in machine learning, deep learning and building intelligent applications.
 - 💻 Experienced in developing practical applications using React, Firebase and modern web technologies.
-- 🏆 Participated in hackathons and technical communities, including my role as a Cloud Junction Ambassador.
+- 🏆 Active in hackathons and technical communities, including my role as a Cloud Junction Ambassador.
 - 🎯 Focused on strengthening technical foundations and developing industry-relevant projects.
 
 ---
 
 ## 🚀 Featured Projects
 
-### 🏡 1. Roomora — AI-Powered Interior Design Platform
+### 🏡 Roomora — AI-Powered Interior Design Platform
 
 An AI-powered interior design application that helps users explore room design ideas and generate creative interior concepts.
 
@@ -75,11 +78,11 @@ An AI-powered interior design application that helps users explore room design i
 - Interactive interface for exploring interior design concepts.
 - Backend integration for AI-powered functionality.
 
-🔗 Repository: [Roomora](#)
+🔗 [GitHub Repository](ADD_ROOMORA_REPOSITORY_LINK)
 
 ---
 
-### 🌾 2. Cropar — Plant Disease Detection
+### 🌾 Cropar — Plant Disease Detection
 
 A deep learning project designed to identify plant diseases from leaf images using image classification.
 
@@ -87,15 +90,15 @@ A deep learning project designed to identify plant diseases from leaf images usi
 
 **Highlights**
 - Developed a CNN-based image classification model.
-- Achieved approximately 92% accuracy across five classes.
 - Implemented image preprocessing for model training.
 - Connected the trained model with a web-based prediction interface.
+- Built an application to support plant disease identification.
 
 🔗 [GitHub Repository](https://github.com/ayishanu17-crypto/Cropcare)
 
 ---
 
-### 💬 3. Kvantum Room — Real-Time Collaboration Platform
+### 💬 Kvantum Room — Real-Time Collaboration Platform
 
 A collaborative learning platform combining real-time communication, an interactive whiteboard and AI-powered doubt solving.
 
@@ -113,21 +116,21 @@ A collaborative learning platform combining real-time communication, an interact
 
 ## 🛠️ Tech Stack
 
-**🐍 Programming Languages**
+### 🐍 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
 
-**📊 Data Science & AI/ML**
+### 📊 Data Science & AI/ML
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
 ![Keras](https://img.shields.io/badge/Keras-D00000?style=flat&logo=keras&logoColor=white)
 
-**🌐 Web Development**
+### 🌐 Web Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
@@ -135,14 +138,14 @@ A collaborative learning platform combining real-time communication, an interact
 ![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 
-**☁️ Backend & Cloud**
+### ☁️ Backend & Cloud
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
 ![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
 
-**🔧 Tools**
+### 🔧 Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
@@ -160,10 +163,11 @@ A collaborative learning platform combining real-time communication, an interact
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievements & Experience
 
 - 🏆 **Top 50 out of 130+ teams** — Gitanjali College 48-Hour Hackathon.
 - ☁️ **Cloud Junction Ambassador** — Promoting technical programs and engaging students in cloud initiatives (July 2026).
+- 📊 **Deloitte Australia Data Analytics Job Simulation** — Forage, December 2026.
 
 ---
 
