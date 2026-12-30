@@ -18,7 +18,7 @@ B.Tech Computer Science and Engineering student passionate about building intell
 ```javascript
 const ayisha = {
   education: "B.Tech Computer Science & Engineering",
-  semester: "5th Semester",
+  semester: "6th Semester",
   interests: [
     "Artificial Intelligence",
     "Machine Learning",
