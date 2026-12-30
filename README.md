@@ -1,91 +1,126 @@
+
 <div align="center">
 
 # 👋 Hi, I'm Ayisha Shaik
 
-### 🐍 Python &nbsp;|&nbsp; 📊 Data Science &nbsp;|&nbsp; 🤖 AI/ML &nbsp;|&nbsp; 💻 Computer Science
+### 🐍 Python | 📊 Data Science | 🤖 AI/ML | 💻 Computer Science
 
-5th-semester CSE student building practical software while developing deeper expertise in Python, Data Science, and Machine Learning.
+B.Tech Computer Science and Engineering student passionate about building intelligent applications, exploring data-driven solutions, and applying AI/ML to real-world problems.
+
+[GitHub](https://github.com/ayishanu17-crypto) • [LinkedIn](https://www.linkedin.com/in/ayisha-shaik-60018a354/)
 
 </div>
 
-<br>
+---
 
 ## 🧑‍💻 Who I Am
 
 ```javascript
 const ayisha = {
-  education: "B.Tech Computer Science & Engineering (5th Semester)",
-  focus: ["Python", "Data Science", "Machine Learning", "AI/ML fundamentals"],
-  learning: ["Statistics & Probability", "Data Analysis", "ML Algorithms", "SQL"],
-  building: ["AI/ML projects", "Data-driven applications"],
-  background: ["Web development", "React", "Firebase"],
-  currentRole: "Cloud Junction Ambassador",
-  openTo: ["Internships", "AI/ML & Data Science opportunities", "Collaboration"]
+  education: "B.Tech Computer Science & Engineering",
+  semester: "5th Semester",
+  interests: [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Data Science",
+    "Software Development"
+  ],
+  learning: [
+    "Python",
+    "Statistics & Probability",
+    "Data Analysis",
+    "Machine Learning",
+    "SQL"
+  ],
+  building: [
+    "AI-powered applications",
+    "Data-driven solutions",
+    "Machine Learning projects"
+  ],
+  experience: [
+    "Cloud Junction Ambassador",
+    "Software & Web Development Projects"
+  ],
+  openTo: [
+    "Internships",
+    "Research Opportunities",
+    "Hackathons",
+    "Technical Collaborations"
+  ]
 };
 ```
 
-<br>
-
 ## 🧠 About Me
 
-- 🎓 5th-semester B.Tech CSE student, actively transitioning my primary focus toward **Python, Data Science, and AI/ML**
-- 📊 Working hands-on with **NumPy, Pandas, and SQL** for data analysis, and **TensorFlow/Keras** for model building
-- 💻 Bring practical software development experience (React, Firebase) as a supporting skill set — not my primary direction
-- 🏆 Active in hackathons and technical communities, including a Cloud Junction Ambassador role
-- 🎯 Currently building toward internship readiness in Data Science and AI/ML
+- 🎓 5th-semester B.Tech CSE student developing expertise in Python, Data Science and AI/ML.
+- 📊 Exploring data analysis, statistical concepts, NumPy, Pandas and SQL.
+- 🤖 Interested in machine learning, deep learning and building intelligent applications.
+- 💻 Experienced in developing practical applications using React, Firebase and modern web technologies.
+- 🏆 Participated in hackathons and technical communities, including my role as a Cloud Junction Ambassador.
+- 🎯 Focused on strengthening technical foundations and developing industry-relevant projects.
 
-<br>
+---
 
 ## 🚀 Featured Projects
 
-### 🌾 Crop Care — Plant Disease Detection
+### 🏡 1. Roomora — AI-Powered Interior Design Platform
 
-A machine learning project focused on classifying plant diseases from images.
+An AI-powered interior design application that helps users explore room design ideas and generate creative interior concepts.
 
-| Layer | Technologies |
-|---|---|
-| Model | Python, TensorFlow, Keras |
-| Interface | HTML, CSS, JavaScript |
+**Technologies:** React, JavaScript, Gemini AI, Node.js, Express.js.
 
 **Highlights**
-- CNN-based image classification model for plant disease detection
-- Image preprocessing pipeline built into the training workflow
-- Web-based interface connecting the trained model to user-facing predictions
+- Integrated Google's Gemini AI for intelligent design assistance.
+- AI-powered room design and image generation.
+- Interactive interface for exploring interior design concepts.
+- Backend integration for AI-powered functionality.
 
-🔗 [Repository](https://github.com/ayishanu17-crypto/Cropcare)
+🔗 Repository: [Roomora](#)
 
-<br>
+---
 
-### 💬 Kvantum Room — Real-Time Collaboration Platform
+### 🌾 2. Cropar — Plant Disease Detection
 
-A collaborative platform combining real-time chat, a shared whiteboard, and an AI-powered doubt solver.
+A deep learning project designed to identify plant diseases from leaf images using image classification.
 
-| Layer | Technologies |
-|---|---|
-| Frontend | React, TypeScript, Tailwind CSS, Vite |
-| Backend/Realtime | Firebase |
+**Technologies:** Python, TensorFlow, Keras, CNN, HTML, CSS, JavaScript.
 
 **Highlights**
-- Real-time synchronization across chat and whiteboard features via Firebase
-- Multiple collaborative tools unified into a single responsive interface
-- AI-powered doubt-solving feature integrated into the platform
+- Developed a CNN-based image classification model.
+- Achieved approximately 92% accuracy across five classes.
+- Implemented image preprocessing for model training.
+- Connected the trained model with a web-based prediction interface.
 
-🔗 [Repository](https://github.com/ayishanu17-crypto/study-room)
+🔗 [GitHub Repository](https://github.com/ayishanu17-crypto/Cropcare)
 
-<br>
+---
 
-> 🔍 More projects and experiments are available across my GitHub repositories.
+### 💬 3. Kvantum Room — Real-Time Collaboration Platform
 
-<br>
+A collaborative learning platform combining real-time communication, an interactive whiteboard and AI-powered doubt solving.
+
+**Technologies:** React, TypeScript, Tailwind CSS, Vite, Firebase.
+
+**Highlights**
+- Real-time chat and collaborative whiteboard functionality.
+- Firebase-powered real-time synchronization.
+- AI-powered doubt-solving functionality.
+- Multiple collaboration tools integrated into one platform.
+
+🔗 [GitHub Repository](https://github.com/ayishanu17-crypto/study-room)
+
+---
 
 ## 🛠️ Tech Stack
 
-**🐍 Languages & Core**
+**🐍 Programming Languages**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 
-**📊 Data Science & AI**
+**📊 Data Science & AI/ML**
 
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
@@ -96,18 +131,16 @@ A collaborative platform combining real-time chat, a shared whiteboard, and an A
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/TailwindCSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white)
 
-**☁️ Backend / Cloud**
+**☁️ Backend & Cloud**
 
 ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat&logo=firebase&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat&logo=mongodb&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
 
 **🔧 Tools**
 
@@ -115,50 +148,53 @@ A collaborative platform combining real-time chat, a shared whiteboard, and an A
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
 
-<br>
+---
 
 ## 🎯 Current Focus
-🐍 Python → deepening core skills for Data Science & AI/ML
-📊 Data Analysis → NumPy, Pandas, SQL
-📈 Statistics → building foundational understanding for modeling
-🤖 Machine Learning → core algorithms, TensorFlow, Keras
-📚 Applied Projects → translating fundamentals into real-world builds
 
+- 🐍 **Python:** Strengthening programming and problem-solving skills.
+- 📊 **Data Science:** Learning data analysis with NumPy, Pandas and SQL.
+- 📈 **Statistics:** Building mathematical and statistical foundations.
+- 🤖 **Machine Learning:** Understanding ML algorithms and deep learning.
+- 🚀 **Project Development:** Applying technical knowledge to practical problems.
 
-<br>
+---
 
 ## 🏆 Achievements
 
-- 🏆 **Top 50 of 130+ teams** — Gitanjali College 48-Hour Hackathon
-- ☁️ **Cloud Junction Ambassador** — promoting technical programs and engaging students around cloud initiatives *(July 2026)*
+- 🏆 **Top 50 out of 130+ teams** — Gitanjali College 48-Hour Hackathon.
+- ☁️ **Cloud Junction Ambassador** — Promoting technical programs and engaging students in cloud initiatives (July 2026).
 
-<br>
+---
 
 ## 📊 GitHub Stats
 
 <div align="center">
 
 <img src="https://github-stats-extended.vercel.app/api?username=ayishanu17-crypto&show_icons=true&theme=default&hide_title=true" width="48%" />
+
 <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=ayishanu17-crypto&layout=compact&theme=default&hide_title=true" width="35%" />
 
 </div>
 
-<br>
+---
 
-## 🌐 Connect
+## 🌐 Connect With Me
 
 <div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ayishanu17-crypto)
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayisha-shaik-60018a354/)
+
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ayishashaik1979@gmail.com)
 
 </div>
 
-<br>
+---
 
 <div align="center">
 
-*Learning the fundamentals, building real projects, and preparing for internship opportunities in Data Science and AI/ML.*
+*Learning continuously, building meaningful projects, and exploring the possibilities of AI, Machine Learning and Data Science.*
 
 </div>
