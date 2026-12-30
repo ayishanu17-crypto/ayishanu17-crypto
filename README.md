@@ -78,11 +78,11 @@ An AI-powered interior design application that helps users explore room design i
 - Interactive interface for exploring interior design concepts.
 - Backend integration for AI-powered functionality.
 
-🔗 [GitHub Repository](ADD_ROOMORA_REPOSITORY_LINK)
+🔗 [GitHub Repository](https://github.com/ayishanu17-crypto/Roomora)
 
 ---
 
-### 🌾 Cropar — Plant Disease Detection
+### 🌾 Cropare — Plant Disease Detection
 
 A deep learning project designed to identify plant diseases from leaf images using image classification.
 
