@@ -19,7 +19,7 @@ B.Tech Computer Science and Engineering student passionate about building intell
 ```javascript
 const ayisha = {
   education: "B.Tech Computer Science & Engineering",
-  semester: "5th Semester",
+  semester: "6th Semester",
 
   interests: [
     "Artificial Intelligence",
@@ -62,7 +62,7 @@ const ayisha = {
 
 ## 🧠 About Me
 
-- 🎓 5th-semester B.Tech CSE student developing expertise in Python, Data Science and AI/ML.
+- 🎓 6th-semester B.Tech CSE student developing expertise in Python, Data Science and AI/ML.
 - 📊 Exploring data analysis, statistical concepts, NumPy, Pandas and SQL.
 - 🤖 Interested in machine learning, deep learning and building intelligent applications.
 - 🧠 Exploring agentic AI, multi-step workflows and AI-powered automation.
@@ -103,7 +103,7 @@ An AI-powered interior design application that helps users explore room design i
 - Interactive interface for exploring interior design concepts.
 - Backend integration for AI-powered functionality.
 
-🔗 [GitHub Repository](ADD_ROOMORA_REPOSITORY_LINK)
+🔗 [GitHub Repository](https://github.com/ayishanu17-crypto/Roomora)
 
 ---
 
