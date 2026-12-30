@@ -74,7 +74,7 @@ const ayisha = {
 
 ## 🚀 Featured Projects
 
-### 🛡️ 1. HEAL — Self-Healing Incident Advisor (Level 02)
+### 🛡️ 1. HEAL — Self-Healing Incident Advisor 
 
 An autonomous, read-only AI agent that investigates live production incidents via FastAPI webhooks and generates human-gated remediation reports.
 
@@ -87,7 +87,7 @@ An autonomous, read-only AI agent that investigates live production incidents vi
 - Ensured proposed fixes remain unapplied until human approval.
 - Automated generation of structured JSON approval packages, HTML diagnostic reports and tool-call audit traces.
 
-🔗 [GitHub Repository](ADD_HEAL_GITHUB_LINK) | 🚀 [Live API Docs](ADD_HEAL_API_DOCS_LINK)
+🔗 [GitHub Repository](ADD_HEAL_GITHUB_LINK) | 🚀 [Live API Docs](https://github.com/ayishanu17-crypto/Heal)
 
 ---
 
@@ -107,7 +107,7 @@ An AI-powered interior design application that helps users explore room design i
 
 ---
 
-### 🌾 3. Cropar — Plant Disease Detection
+### 🌾 3. Cropare — Plant Disease Detection
 
 A deep learning project designed to identify plant diseases from leaf images using image classification.
 
