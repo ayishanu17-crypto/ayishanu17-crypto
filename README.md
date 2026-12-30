@@ -87,7 +87,7 @@ An autonomous, read-only AI agent that investigates live production incidents vi
 - Ensured proposed fixes remain unapplied until human approval.
 - Automated generation of structured JSON approval packages, HTML diagnostic reports and tool-call audit traces.
 
-🔗 [GitHub Repository](ADD_HEAL_GITHUB_LINK) | 🚀 [Live API Docs](https://github.com/ayishanu17-crypto/Heal)
+🔗 [GitHub Repository](https://github.com/ayishanu17-crypto/Heal) 
 
 ---
 
